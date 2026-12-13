@@ -11,6 +11,8 @@ struct Season
 
 int main()
 {
+    auto foo = []() -> int {};
+
     std::array<Season, 4> seasons{
         {{"Spring", 285.0},
          {"Summer", 296.0},
